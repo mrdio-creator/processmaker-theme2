@@ -6,9 +6,7 @@
 body {
     --custom-theme-version: "1.0.4";
 }
-body {
-    background-color: #ff0000 !important;
-}
+
 
 /* Make Dynaform containers red */
 .panel,
