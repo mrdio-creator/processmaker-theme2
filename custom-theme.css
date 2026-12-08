@@ -1,22 +1,3 @@
-const css = `
-    body,
-    form,
-    .panel,
-    .panel-heading,
-    .panel-body {
-        background-color: #ffcccc !important;
-    }
-
-    input,
-    select,
-    textarea {
-        border: 1px solid red !important;
-    }
-
-    button,
-    .btn {
-        background-color: #cc0000 !important;
-        color: white !important;
-    }
-`;
-
+body {
+    background-color: red !important;
+}
