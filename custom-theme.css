@@ -1,21 +1,27 @@
-/* Input fields */
-.form-control {
-    border-radius: 8px !important;
-    border: 1px solid #d1d5db !important;
-}
+const css = `
+    body,
+    form,
+    .panel,
+    .panel-heading,
+    .panel-body {
+        background-color: #ffcccc !important;
+    }
 
-/* Focus */
-.form-control:focus {
-    border-color: #2563eb !important;
-    box-shadow: none !important;
-}
+    input,
+    select,
+    textarea {
+        border: 1px solid red !important;
+    }
 
-/* Validation errors */
-.has-error .help-block {
-    color: #dc2626 !important;
-}
+    button,
+    .btn {
+        background-color: #cc0000 !important;
+        color: white !important;
+    }
+`;
 
+const doc = document.getElementById('frameMain').contentDocument;
 
-form {
-    display: none !important;
-}
+const style = doc.createElement('style');
+style.textContent = css;
+doc.head.appendChild(style);
