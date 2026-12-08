@@ -1,0 +1,42 @@
+.section-header {
+    display: flex;
+    align-items: stretch;
+    direction: rtl;
+    width: 100%;
+    height: 46px;
+    margin: 22px 0 16px;
+}
+
+.section-number {
+    width: 53px;
+    flex-shrink: 0;
+    background: #526D82;
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Tahoma, sans-serif;
+    font-size: 17px;
+    font-weight: bold;
+    border-radius: 0 7px 7px 0;
+}
+
+.section-content {
+    flex: 1;
+    background: #EDF2F6;
+    display: flex;
+    align-items: center;
+    padding: 0 16px;
+}
+
+.section-title {
+    font-family: 'B Titr', Tahoma, sans-serif;
+    font-size: 14px;
+    color: #334155;
+}
+
+.section-accent {
+    width: 5px;
+    background: #A7B8C7;
+    border-radius: 7px 0 0 7px;
+}
