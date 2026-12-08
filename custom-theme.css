@@ -1,1 +1,19 @@
 
+
+/* ProcessMaker CSS test */
+
+body {
+    background-color: #ff0000 !important;
+}
+
+/* Make Dynaform containers red */
+.panel,
+.panel-body,
+.pmdynaform-container {
+    border: 5px solid #ff0000 !important;
+}
+
+/* Make form labels blue */
+label {
+    color: #0000ff !important;
+}
