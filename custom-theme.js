@@ -1,9 +1,14 @@
-console.log("MAIN PAGE:", location.href);
+const cssFiles = [
+    'https://mrdio-creator.github.io/processmaker-theme2/custom-theme.css',
+];
 
-const frame = document.getElementById("frameMain");
+cssFiles.forEach(url => {
+    const link = document.createElement('link');
 
-console.log("frameMain:", frame);
-console.log("frame URL:", frame?.contentWindow?.location.href);
-console.log("frame body:", frame?.contentDocument?.body);
-console.log("frame background:", frame?.contentDocument?.body &&
-    getComputedStyle(frame.contentDocument.body).backgroundColor);
+    link.href = url;
+    link.type = 'text/css';
+    link.rel = 'stylesheet';
+    link.media = 'screen,print';
+
+    document.head.appendChild(link);
+});
