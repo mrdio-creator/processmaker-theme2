@@ -1,0 +1,64 @@
+#submit0000000001 {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+/* Button */
+#submit0000000001 button,
+#submit0000000001 input[type="submit"],
+#submit0000000001 .btn {
+    background: linear-gradient(145deg, #737d89 0%, #555f6b 50%, #424b56 100%) !important;
+    color: #ffffff !important;
+
+    border: 1px solid #48525e !important;
+    border-radius: 8px !important;
+
+    padding: 11px 34px !important;
+    min-height: 43px;
+
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.4px;
+
+    box-shadow:
+        0 3px 6px rgba(0,0,0,0.18),
+        0 1px 2px rgba(0,0,0,0.12),
+        inset 0 1px 0 rgba(255,255,255,0.22),
+        inset 0 -1px 0 rgba(0,0,0,0.12) !important;
+
+    text-shadow: 0 1px 1px rgba(0,0,0,0.2);
+
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+/* Hover */
+#submit0000000001 button:hover,
+#submit0000000001 input[type="submit"]:hover,
+#submit0000000001 .btn:hover {
+    background: linear-gradient(145deg, #85909d, #606b78) !important;
+    border-color: #687482 !important;
+
+    box-shadow:
+        0 5px 12px rgba(0,0,0,0.2),
+        inset 0 1px 0 rgba(255,255,255,0.25) !important;
+
+    transform: translateY(-2px);
+}
+
+/* Active */
+#submit0000000001 button:active,
+#submit0000000001 input[type="submit"]:active,
+#submit0000000001 .btn:active {
+    transform: translateY(1px);
+    box-shadow: inset 0 2px 4px rgba(0,0,0,0.2) !important;
+}
+
+/* Keyboard focus */
+#submit0000000001 button:focus-visible,
+#submit0000000001 input[type="submit"]:focus-visible,
+#submit0000000001 .btn:focus-visible {
+    outline: 3px solid rgba(107, 125, 148, 0.35);
+    outline-offset: 3px;
+}
