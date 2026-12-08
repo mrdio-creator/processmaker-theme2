@@ -1,0 +1,327 @@
+
+/* =========================================
+   MARAHEL PIADEH SAZI - GRID DESIGN
+========================================= */
+
+/* Main grid container */
+.grid {
+    width: 100% !important;
+    float: none !important;
+    padding: 18px !important;
+    background: #ffffff !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 12px !important;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04) !important;
+    direction: rtl !important;
+}
+
+/* =========================================
+   TITLE SECTION
+========================================= */
+
+.grid .pmdynaform-grid-new {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    margin-bottom: 18px !important;
+}
+
+.grid .pmdynaform-grid-title {
+    margin: 0 !important;
+    color: #1e293b !important;
+    font-size: 15px !important;
+    font-weight: 700 !important;
+}
+
+/* =========================================
+   ADD ROW BUTTON
+========================================= */
+
+.grid .pmdynaform-grid-newitem {
+    background: #f1f5f9 !important;
+    border: 1px solid #cbd5e1 !important;
+    border-radius: 7px !important;
+    padding: 7px 13px !important;
+    color: #334155 !important;
+    transition: all .2s ease !important;
+}
+
+.grid .pmdynaform-grid-newitem:hover {
+    background: #e2e8f0 !important;
+}
+
+.grid .pmdynaform-grid-plus {
+    background: transparent !important;
+    border: none !important;
+    color: #475569 !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+}
+
+/* =========================================
+   GRID HEADER
+========================================= */
+
+.grid .pmdynaform-grid-thead {
+    display: flex !important;
+    align-items: center !important;
+    background: #f1f5f9 !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 8px 8px 0 0 !important;
+    padding: 12px 4px !important;
+    margin: 0 !important;
+    color: #475569 !important;
+    font-size: 12px !important;
+}
+
+.grid .title-column {
+    width: 100% !important;
+    text-align: center !important;
+    color: #475569 !important;
+    font-weight: 700 !important;
+    white-space: normal !important;
+}
+
+/* =========================================
+   GRID BODY
+========================================= */
+
+.grid .pmdynaform-grid-tbody {
+    border: 1px solid #e2e8f0 !important;
+    border-top: none !important;
+    border-radius: 0 0 8px 8px !important;
+    overflow: hidden !important;
+}
+
+/* =========================================
+   INDIVIDUAL ROWS
+========================================= */
+
+.grid .pmdynaform-grid-row {
+    display: flex !important;
+    align-items: stretch !important;
+    margin: 0 !important;
+    padding: 10px 4px !important;
+    border-bottom: 1px solid #e2e8f0 !important;
+    background: #ffffff !important;
+}
+
+.grid .pmdynaform-grid-row:last-child {
+    border-bottom: none !important;
+}
+
+.grid .pmdynaform-grid-row:hover {
+    background: #f8fafc !important;
+}
+
+/* =========================================
+   BOOTSTRAP SPACING OVERRIDE
+========================================= */
+
+.grid .grid-cell-responsive > .row,
+.grid .index-row > .row {
+    margin: 0 !important;
+}
+
+/* =========================================
+   CELL ALIGNMENT
+========================================= */
+
+.grid .grid-cell-responsive {
+    padding: 0 5px !important;
+    vertical-align: middle !important;
+    box-sizing: border-box !important;
+}
+
+.grid .grid-cell-responsive > .row {
+    height: 100% !important;
+}
+
+.grid .grid-cell-responsive .col-xs-12 {
+    padding: 0 !important;
+}
+
+/* =========================================
+   INPUTS & TEXTAREAS - COMMON DESIGN
+========================================= */
+
+.grid input.form-control,
+.grid textarea.form-control {
+    display: block !important;
+    box-sizing: border-box !important;
+    width: 100% !important;
+
+    padding: 11px 13px !important;
+
+    background: #f8fafc !important;
+    color: #334155 !important;
+
+    border: 1px solid #cbd5e1 !important;
+    border-radius: 9px !important;
+
+    font-family: inherit !important;
+    font-size: 13px !important;
+    line-height: 1.6 !important;
+
+    direction: rtl !important;
+    text-align: right !important;
+
+    outline: none !important;
+
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04) !important;
+
+    transition: border-color .2s ease,
+                box-shadow .2s ease,
+                background .2s ease !important;
+}
+
+/* =========================================
+   REGULAR INPUTS
+========================================= */
+
+.grid input.form-control {
+    height: 40px !important;
+}
+
+/* =========================================
+   TEXTAREAS
+========================================= */
+
+.grid textarea.form-control {
+    height: auto !important;
+    min-height: 0 !important;
+
+    resize: vertical !important;
+    overflow: auto !important;
+}
+
+/* =========================================
+   DROPDOWNS / SELECT
+========================================= */
+
+.grid select.form-control {
+    display: block !important;
+    box-sizing: border-box !important;
+
+    width: 100% !important;
+    height: 40px !important;
+
+    padding: 8px 13px !important;
+
+    background-color: #f8fafc !important;
+    color: #334155 !important;
+
+    border: 1px solid #cbd5e1 !important;
+    border-radius: 9px !important;
+
+    font-family: inherit !important;
+    font-size: 13px !important;
+    line-height: 1.6 !important;
+
+    direction: rtl !important;
+    text-align: right !important;
+
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04) !important;
+
+    outline: none !important;
+    cursor: pointer !important;
+
+    transition: border-color .2s ease,
+                box-shadow .2s ease,
+                background .2s ease !important;
+}
+
+/* Dropdown options */
+.grid select.form-control option {
+    background: #ffffff !important;
+    color: #334155 !important;
+    padding: 8px !important;
+}
+
+/* =========================================
+   HOVER
+========================================= */
+
+.grid input.form-control:hover,
+.grid textarea.form-control:hover,
+.grid select.form-control:hover {
+    border-color: #93c5fd !important;
+    background: #ffffff !important;
+}
+
+/* =========================================
+   FOCUS
+========================================= */
+
+.grid input.form-control:focus,
+.grid textarea.form-control:focus,
+.grid select.form-control:focus {
+    background: #ffffff !important;
+    border-color: #3b82f6 !important;
+
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.13) !important;
+
+    outline: none !important;
+}
+
+/* =========================================
+   PLACEHOLDER
+========================================= */
+
+.grid input.form-control::placeholder,
+.grid textarea.form-control::placeholder {
+    color: #94a3b8 !important;
+    opacity: 1 !important;
+}
+
+/* =========================================
+   DISABLED
+========================================= */
+
+.grid input.form-control:disabled,
+.grid textarea.form-control:disabled,
+.grid select.form-control:disabled {
+    background: #f1f5f9 !important;
+    color: #94a3b8 !important;
+    cursor: not-allowed !important;
+}
+
+/* =========================================
+   ROW NUMBER
+========================================= */
+
+.grid .index-row {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+.grid .rowIndex {
+    color: #64748b !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+}
+
+/* =========================================
+   DELETE BUTTON
+========================================= */
+
+.grid .pmdynaform-grid-removerow-responsive {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+.grid .pmdynaform-grid-removerow-responsive .glyphicon {
+    background: #fff1f2 !important;
+    color: #e11d48 !important;
+    border: 1px solid #ffe4e6 !important;
+    border-radius: 6px !important;
+    padding: 7px !important;
+    cursor: pointer !important;
+    box-shadow: none !important;
+}
+
+.grid .pmdynaform-grid-removerow-responsive .glyphicon:hover {
+    background: #ffe4e6 !important;
+}
