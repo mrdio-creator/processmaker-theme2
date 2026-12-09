@@ -1,10 +1,23 @@
+```css
 /* =========================================
-   TEXTAREA FIELD
+   TEXTAREA FIELD WRAPPER
 ========================================= */
 
 .custom-textarea-field {
-    margin-bottom: 22px !important;
+    background: #F8FAFC !important;
+    border: 1px solid #E2E8F0 !important;
+    border-left: 2px solid #526D82 !important;
+    border-radius: 7px !important;
+
+    padding: 8px 11px !important;
+    margin-bottom: 10px !important;
+
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.025) !important;
+
+    transition: background 0.2s ease,
+                border-color 0.2s ease !important;
 }
+
 
 /* =========================================
    LABEL - BOOTSTRAP GRID OVERRIDE
@@ -23,11 +36,12 @@
     text-align: right !important;
     direction: rtl !important;
 
-    color: #334155 !important;
-    font-size: 13px !important;
+    color: #475569 !important;
+    font-size: 12px !important;
     font-weight: 600 !important;
     line-height: 1.5 !important;
 }
+
 
 /* =========================================
    BOOTSTRAP COLUMN OVERRIDE
@@ -41,6 +55,7 @@
     padding: 0 !important;
 }
 
+
 /* =========================================
    TEXTAREA
 ========================================= */
@@ -52,13 +67,13 @@
     width: 100% !important;
     min-height: 130px !important;
 
-    padding: 14px 16px !important;
+    padding: 10px 11px !important;
 
-    background: #f8fafc !important;
-    color: #334155 !important;
+    background: #FFFFFF !important;
+    color: #1E293B !important;
 
-    border: 1px solid #cbd5e1 !important;
-    border-radius: 10px !important;
+    border: 1px solid #DCE5ED !important;
+    border-radius: 5px !important;
 
     font-family: inherit !important;
     font-size: 14px !important;
@@ -70,50 +85,73 @@
     resize: vertical !important;
     outline: none !important;
 
-    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04) !important;
+    box-shadow: none !important;
 
     transition: border-color 0.2s ease,
                 box-shadow 0.2s ease,
                 background 0.2s ease !important;
 }
 
+
 /* =========================================
    HOVER
 ========================================= */
 
 .custom-textarea-field textarea:hover {
-    border-color: #93c5fd !important;
-    background: #ffffff !important;
+    border-color: #CBD5E1 !important;
 }
+
 
 /* =========================================
    FOCUS
 ========================================= */
 
 .custom-textarea-field textarea:focus {
-    background: #ffffff !important;
-    border-color: #3b82f6 !important;
+    background: #FFFFFF !important;
+    border-color: #526D82 !important;
 
-    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.13) !important;
+    box-shadow: 0 0 0 2px rgba(82, 109, 130, 0.10) !important;
 
     outline: none !important;
 }
+
+
+/* =========================================
+   WRAPPER FOCUS
+========================================= */
+
+.custom-textarea-field:focus-within {
+    background: #F1F6FA !important;
+    border-color: #CBD5E1 !important;
+}
+
 
 /* =========================================
    PLACEHOLDER
 ========================================= */
 
 .custom-textarea-field textarea::placeholder {
-    color: #94a3b8 !important;
+    color: #94A3B8 !important;
     opacity: 1 !important;
 }
+
 
 /* =========================================
    DISABLED
 ========================================= */
 
 .custom-textarea-field textarea:disabled {
-    background: #f1f5f9 !important;
-    color: #94a3b8 !important;
+    background: #E9EEF3 !important;
+    color: #64748B !important;
     cursor: not-allowed !important;
 }
+
+
+/* =========================================
+   REMOVE DEFAULT EXTRA SPACING
+========================================= */
+
+.custom-textarea-field .form-control {
+    margin-bottom: 0 !important;
+}
+```
