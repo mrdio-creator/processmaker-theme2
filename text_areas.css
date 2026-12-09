@@ -10,7 +10,7 @@
    LABEL - BOOTSTRAP GRID OVERRIDE
 ========================================= */
 
-#textareaVar001 > label.control-label {
+.custom-textarea-field > label.control-label {
     float: none !important;
     display: block !important;
 
@@ -33,7 +33,7 @@
    BOOTSTRAP COLUMN OVERRIDE
 ========================================= */
 
-#textareaVar001 > div[class*="col-"] {
+.custom-textarea-field > div[class*="col-"] {
     float: none !important;
     width: 100% !important;
     max-width: 100% !important;
@@ -45,8 +45,7 @@
    TEXTAREA
 ========================================= */
 
-#textareaVar001 textarea,
-textarea.custom-textarea-input {
+.custom-textarea-field textarea {
     display: block !important;
     box-sizing: border-box !important;
 
@@ -82,7 +81,7 @@ textarea.custom-textarea-input {
    HOVER
 ========================================= */
 
-#textareaVar001 textarea:hover {
+.custom-textarea-field textarea:hover {
     border-color: #93c5fd !important;
     background: #ffffff !important;
 }
@@ -91,9 +90,8 @@ textarea.custom-textarea-input {
    FOCUS
 ========================================= */
 
-#textareaVar001 textarea:focus {
+.custom-textarea-field textarea:focus {
     background: #ffffff !important;
-
     border-color: #3b82f6 !important;
 
     box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.13) !important;
@@ -105,7 +103,7 @@ textarea.custom-textarea-input {
    PLACEHOLDER
 ========================================= */
 
-#textareaVar001 textarea::placeholder {
+.custom-textarea-field textarea::placeholder {
     color: #94a3b8 !important;
     opacity: 1 !important;
 }
@@ -114,7 +112,7 @@ textarea.custom-textarea-input {
    DISABLED
 ========================================= */
 
-#textareaVar001 textarea:disabled {
+.custom-textarea-field textarea:disabled {
     background: #f1f5f9 !important;
     color: #94a3b8 !important;
     cursor: not-allowed !important;
