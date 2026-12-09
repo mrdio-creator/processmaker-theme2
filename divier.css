@@ -10,7 +10,7 @@
 .section-number {
     width: 53px;
     flex-shrink: 0;
-    background: #526D82;
+    background: #526579;
     color: #FFFFFF;
     display: flex;
     align-items: center;
@@ -23,7 +23,7 @@
 
 .section-content {
     flex: 1;
-    background: #EDF2F6;
+    background: #E4E9EE;
     display: flex;
     align-items: center;
     padding: 0 16px;
@@ -32,11 +32,11 @@
 .section-title {
     font-family: 'B Titr', Tahoma, sans-serif;
     font-size: 14px;
-    color: #334155;
+    color: #354454;
 }
 
 .section-accent {
-    width: 5px;
-    background: #A7B8C7;
+    width: 4px;
+    background: #AAB8C5;
     border-radius: 7px 0 0 7px;
 }
