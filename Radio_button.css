@@ -1,6 +1,6 @@
-/*Radio button*/
-/*uses Radio1 class*/
-
+/* =================================
+   RADIO BUTTON - Radio1
+   ================================= */
 
 /* Main field wrapper */
 #Radio1 {
@@ -8,10 +8,14 @@
     border: 1px solid #E2E8F0 !important;
     border-radius: 10px !important;
     padding: 14px !important;
+
     display: flex !important;
     flex-wrap: wrap !important;
     align-items: flex-start !important;
     gap: 12px !important;
+
+    width: 100% !important;
+    box-sizing: border-box !important;
 }
 
 /* Field title column */
@@ -38,6 +42,7 @@
     float: none !important;
     padding: 0 !important;
     flex: 0 0 100% !important;
+    box-sizing: border-box !important;
 }
 
 /* Options container */
@@ -45,18 +50,36 @@
     display: flex !important;
     flex-direction: row !important;
     flex-wrap: wrap !important;
-    gap: 10px !important;
+    align-items: stretch !important;
+    justify-content: flex-start !important;
+
     direction: rtl !important;
+
     width: 100% !important;
+    float: none !important;
+    clear: both !important;
+
+    gap: 10px !important;
+    box-sizing: border-box !important;
 }
 
 /* Individual option */
-#Radio1 .radio {
-    display: block !important;
+#Radio1 .pmdynaform-radio-items > .radio {
+    display: flex !important;
+
     width: calc(50% - 5px) !important;
+    max-width: calc(50% - 5px) !important;
+    min-width: 0 !important;
+
     flex: 0 0 calc(50% - 5px) !important;
+
+    float: none !important;
+    clear: none !important;
+
     margin: 0 !important;
     padding: 0 !important;
+
+    box-sizing: border-box !important;
 }
 
 /* Option card */
@@ -65,18 +88,25 @@
     align-items: center !important;
     justify-content: flex-start !important;
     gap: 11px !important;
+
     width: 100% !important;
     min-height: 55px !important;
+
     box-sizing: border-box !important;
+
     padding: 12px 14px !important;
     margin: 0 !important;
+
     border: 1px solid #E2E8F0 !important;
     border-radius: 8px !important;
+
     background: #FFFFFF !important;
     color: #475569 !important;
+
     font-family: Tahoma, sans-serif !important;
     font-size: 13px !important;
     font-weight: 400 !important;
+
     cursor: pointer !important;
     transition: all .2s ease !important;
 }
@@ -85,14 +115,20 @@
 #Radio1 .radio input[type="radio"] {
     appearance: none !important;
     -webkit-appearance: none !important;
+
     position: static !important;
     float: none !important;
+
     flex-shrink: 0 !important;
+
     width: 19px !important;
     height: 19px !important;
+
     margin: 0 !important;
+
     border: 1.5px solid #94A3B8 !important;
     border-radius: 50% !important;
+
     background: #FFFFFF !important;
     cursor: pointer !important;
 }
@@ -107,7 +143,9 @@
     background: #EDF2F6 !important;
     border-color: #526D82 !important;
     color: #334155 !important;
+
     font-weight: 600 !important;
+
     box-shadow: 0 2px 6px rgba(82,109,130,.10) !important;
 }
 
@@ -129,4 +167,23 @@
 
 #Radio1 .pmdynaform-spaceHint {
     display: none !important;
+}
+
+/* Prevent Bootstrap layout interference */
+#Radio1 .pmdynaform-radio-items .radio,
+#Radio1 .pmdynaform-radio-items .radio * {
+    box-sizing: border-box !important;
+}
+
+#Radio1 .pmdynaform-radio-items > .radio {
+    clear: none !important;
+}
+
+/* Responsive: one option per row on narrow screens */
+@media (max-width: 480px) {
+    #Radio1 .pmdynaform-radio-items > .radio {
+        width: 100% !important;
+        max-width: 100% !important;
+        flex: 0 0 100% !important;
+    }
 }
