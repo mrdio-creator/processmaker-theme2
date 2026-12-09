@@ -1,0 +1,111 @@
+
+/* =================================
+   TEXT FIELD WRAPPER
+   ================================= */
+
+.custom-text-field {
+    background: #F8FAFC !important;
+    border: 1px solid #E2E8F0 !important;
+    border-left: 2px solid #526D82 !important;
+    border-radius: 7px !important;
+
+    padding: 8px 11px !important;
+    margin-bottom: 10px !important;
+
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.025) !important;
+
+    transition: background 0.2s ease,
+                border-color 0.2s ease !important;
+}
+
+
+/* =================================
+   LABEL
+   ================================= */
+
+.custom-text-field label {
+    display: block !important;
+    color: #475569 !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    margin-bottom: 5px !important;
+}
+
+
+/* =================================
+   TEXT INPUT
+   ================================= */
+
+.custom-text-field .custom-text-input {
+    width: 100% !important;
+    min-height: 36px !important;
+
+    background: #FFFFFF !important;
+    border: 1px solid #DCE5ED !important;
+    border-radius: 5px !important;
+
+    padding: 7px 10px !important;
+
+    color: #1E293B !important;
+    font-size: 14px !important;
+
+    box-shadow: none !important;
+
+    transition: border-color 0.2s ease,
+                box-shadow 0.2s ease !important;
+}
+
+
+/* =================================
+   INPUT FOCUS
+   ================================= */
+
+.custom-text-field .custom-text-input:focus {
+    background: #FFFFFF !important;
+    border-color: #526D82 !important;
+
+    box-shadow: 0 0 0 2px rgba(82, 109, 130, 0.10) !important;
+
+    outline: none !important;
+}
+
+
+/* =================================
+   WRAPPER FOCUS
+   ================================= */
+
+.custom-text-field:focus-within {
+    background: #F1F6FA !important;
+    border-color: #CBD5E1 !important;
+}
+
+
+/* =================================
+   PLACEHOLDER
+   ================================= */
+
+.custom-text-field .custom-text-input::placeholder {
+    color: #94A3B8 !important;
+    opacity: 1 !important;
+}
+
+
+/* =================================
+   DISABLED INPUT
+   ================================= */
+
+.custom-text-field .custom-text-input:disabled {
+    background: #E9EEF3 !important;
+    color: #64748B !important;
+    cursor: not-allowed !important;
+}
+
+
+/* =================================
+   REMOVE DEFAULT EXTRA SPACING
+   ================================= */
+
+.custom-text-field .form-control {
+    margin-bottom: 0 !important;
+}
+
