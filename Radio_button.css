@@ -1,34 +1,84 @@
-/* =================================
-   RADIO OPTIONS - CARD DESIGN
+/* ============================================
+   RADIO FIELD - CUSTOM WRAPPER + CARD OPTIONS
    Uses class: radio
-   ================================= */
+   ============================================ */
 
-/* Options container */
+
+/* ============================================
+   OUTER FIELD WRAPPER
+   Matches custom-text-field design
+   ============================================ */
+
+.radio:has(.pmdynaform-radio-items) {
+    position: relative !important;
+
+    background: #F8FAFC !important;
+    border: 1px solid #DCE3EA !important;
+    border-radius: 9px !important;
+
+    padding: 12px !important;
+    box-sizing: border-box !important;
+
+    transition: all 0.2s ease !important;
+}
+
+/* Wrapper accent */
+
+
+/* Outer wrapper accent */
+.radio:has(.pmdynaform-radio-items) {
+    border-left: 2px solid #526D82 !important;
+}
+
+
+/* Wrapper hover */
+
+.radio:has(.pmdynaform-radio-items):hover {
+    border-color: #B5C3CE !important;
+    background: #F5F8FA !important;
+}
+
+
+/* ============================================
+   OPTIONS CONTAINER
+   ============================================ */
+
 .radio .pmdynaform-radio-items {
     display: flex !important;
     flex-direction: row !important;
     flex-wrap: wrap !important;
+
     justify-content: flex-start !important;
     align-items: stretch !important;
 
     direction: rtl !important;
 
     width: 100% !important;
+
     margin: 0 !important;
     padding: 0 !important;
+
     gap: 10px !important;
 
     box-sizing: border-box !important;
 }
 
-/* Individual option card */
+
+/* ============================================
+   INDIVIDUAL OPTION CARDS
+   ============================================ */
+
 .radio .pmdynaform-radio-items > .radio {
+    position: relative !important;
+    overflow: hidden !important;
+
     display: flex !important;
     align-items: center !important;
 
     width: calc(50% - 5px) !important;
     max-width: calc(50% - 5px) !important;
     min-width: 0 !important;
+
     flex: 0 0 calc(50% - 5px) !important;
 
     float: none !important;
@@ -42,19 +92,51 @@
     border-radius: 9px !important;
 
     box-sizing: border-box !important;
+
     transition: all 0.2s ease !important;
 }
 
-/* Label */
+
+/* ============================================
+   CARD ACCENT
+   ============================================ */
+
+.radio .pmdynaform-radio-items > .radio::before {
+    content: "" !important;
+
+    position: absolute !important;
+
+    right: 0 !important;
+    top: 20% !important;
+
+    width: 3px !important;
+    height: 60% !important;
+
+    background: #A8B8C6 !important;
+
+    border-radius: 3px 0 0 3px !important;
+
+    opacity: 0.55 !important;
+
+    transition: all 0.2s ease !important;
+}
+
+
+/* ============================================
+   LABEL
+   ============================================ */
+
 .radio .pmdynaform-radio-items > .radio > label {
     display: flex !important;
     align-items: center !important;
 
     width: 100% !important;
+
     margin: 0 !important;
     padding: 0 !important;
 
     color: #475569 !important;
+
     font-family: Tahoma, sans-serif !important;
     font-size: 13px !important;
     font-weight: 500 !important;
@@ -62,34 +144,77 @@
     cursor: pointer !important;
 }
 
-/* Hover effect */
+
+/* ============================================
+   RADIO INPUT
+   ============================================ */
+
+.radio .pmdynaform-radio-items input[type="radio"] {
+    margin-left: 9px !important;
+
+    accent-color: #526D82 !important;
+
+    cursor: pointer !important;
+}
+
+
+/* ============================================
+   CARD HOVER
+   ============================================ */
+
 .radio .pmdynaform-radio-items > .radio:hover {
     background: #F1F5F9 !important;
     border-color: #94A3B8 !important;
 }
 
-/* Radio circle */
-.radio .pmdynaform-radio-items input[type="radio"] {
-    margin-left: 9px !important;
-    accent-color: #526D82 !important;
-    cursor: pointer !important;
+.radio .pmdynaform-radio-items > .radio:hover::before {
+    background: #526D82 !important;
+
+    opacity: 0.85 !important;
+
+    height: 75% !important;
+    top: 12.5% !important;
 }
 
-/* Selected card */
+
+/* ============================================
+   SELECTED CARD
+   ============================================ */
+
 .radio .pmdynaform-radio-items > .radio:has(input[type="radio"]:checked) {
     background: #EDF2F6 !important;
+
     border: 1px solid #526D82 !important;
+
     box-shadow: 0 0 0 2px rgba(82, 109, 130, 0.10) !important;
 }
 
+/* Selected accent */
+
+.radio .pmdynaform-radio-items > .radio:has(input[type="radio"]:checked)::before {
+    background: #526D82 !important;
+
+    opacity: 1 !important;
+
+    width: 4px !important;
+    height: 100% !important;
+    top: 0 !important;
+}
+
 /* Selected label */
+
 .radio .pmdynaform-radio-items > .radio:has(input[type="radio"]:checked) > label {
     color: #354B5E !important;
     font-weight: 600 !important;
 }
 
-/* Keyboard accessibility */
+
+/* ============================================
+   KEYBOARD ACCESSIBILITY
+   ============================================ */
+
 .radio .pmdynaform-radio-items input[type="radio"]:focus-visible {
     outline: 2px solid #526D82 !important;
     outline-offset: 3px !important;
 }
+
