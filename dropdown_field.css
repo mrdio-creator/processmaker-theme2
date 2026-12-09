@@ -1,0 +1,105 @@
+
+/* ============================================
+   DROPDOWN FIELD - CUSTOM DESIGN
+   Uses class: dropdown
+   ============================================ */
+
+
+/* ============================================
+   OUTER WRAPPER
+   ============================================ */
+
+.dropdown {
+    position: relative !important;
+
+    background: #F8FAFC !important;
+    border: 1px solid #DCE3EA !important;
+    border-left: 2px solid #526D82 !important;
+    border-radius: 9px !important;
+
+    padding: 12px !important;
+
+    box-sizing: border-box !important;
+
+    transition: all 0.2s ease !important;
+}
+
+
+/* ============================================
+   DROPDOWN CONTROL
+   ============================================ */
+
+.dropdown select {
+    width: 100% !important;
+    min-height: 38px !important;
+
+    padding: 8px 12px !important;
+
+    background-color: #FFFFFF !important;
+
+    border: 1px solid #DCE3EA !important;
+    border-radius: 7px !important;
+
+    color: #475569 !important;
+
+    font-family: Tahoma, sans-serif !important;
+    font-size: 13px !important;
+    font-weight: 500 !important;
+
+    box-sizing: border-box !important;
+
+    cursor: pointer !important;
+
+    transition: all 0.2s ease !important;
+}
+
+
+/* ============================================
+   HOVER
+   ============================================ */
+
+.dropdown select:hover {
+    border-color: #94A3B8 !important;
+    background-color: #FDFEFE !important;
+}
+
+
+/* ============================================
+   FOCUS
+   ============================================ */
+
+.dropdown select:focus {
+    outline: none !important;
+
+    border-color: #526D82 !important;
+
+    box-shadow: 0 0 0 3px rgba(82, 109, 130, 0.10) !important;
+}
+
+
+/* ============================================
+   DROPDOWN OPTIONS
+   ============================================ */
+
+.dropdown select option {
+    background: #FFFFFF !important;
+    color: #475569 !important;
+
+    font-family: Tahoma, sans-serif !important;
+    font-size: 13px !important;
+
+    padding: 8px !important;
+}
+
+
+/* ============================================
+   DISABLED STATE
+   ============================================ */
+
+.dropdown select:disabled {
+    background: #F1F5F9 !important;
+    color: #94A3B8 !important;
+
+    cursor: not-allowed !important;
+    opacity: 0.8 !important;
+}
