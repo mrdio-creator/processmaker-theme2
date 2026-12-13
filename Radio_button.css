@@ -1,3 +1,4 @@
+
 /* ============================================
    RADIO FIELD - CUSTOM WRAPPER + CARD OPTIONS
    Uses class: radio
@@ -6,7 +7,6 @@
 
 /* ============================================
    OUTER FIELD WRAPPER
-   Matches custom-text-field design
    ============================================ */
 
 .radio:has(.pmdynaform-radio-items) {
@@ -14,24 +14,21 @@
 
     background: #F8FAFC !important;
     border: 1px solid #DCE3EA !important;
+    border-left: 2px solid #526D82 !important;
+
     border-radius: 9px !important;
 
     padding: 12px !important;
+
     box-sizing: border-box !important;
 
     transition: all 0.2s ease !important;
 }
 
-/* Wrapper accent */
 
-
-/* Outer wrapper accent */
-.radio:has(.pmdynaform-radio-items) {
-    border-left: 2px solid #526D82 !important;
-}
-
-
-/* Wrapper hover */
+/* ============================================
+   WRAPPER HOVER
+   ============================================ */
 
 .radio:has(.pmdynaform-radio-items):hover {
     border-color: #B5C3CE !important;
@@ -70,7 +67,7 @@
 
 .radio .pmdynaform-radio-items > .radio {
     position: relative !important;
-    overflow: hidden !important;
+    overflow: visible !important;
 
     display: flex !important;
     align-items: center !important;
@@ -131,6 +128,7 @@
     align-items: center !important;
 
     width: 100% !important;
+    min-width: 0 !important;
 
     margin: 0 !important;
     padding: 0 !important;
@@ -140,6 +138,11 @@
     font-family: Tahoma, sans-serif !important;
     font-size: 13px !important;
     font-weight: 500 !important;
+    line-height: 1.8 !important;
+
+    white-space: normal !important;
+    overflow-wrap: anywhere !important;
+    word-break: normal !important;
 
     cursor: pointer !important;
 }
@@ -150,6 +153,8 @@
    ============================================ */
 
 .radio .pmdynaform-radio-items input[type="radio"] {
+    flex-shrink: 0 !important;
+
     margin-left: 9px !important;
 
     accent-color: #526D82 !important;
@@ -189,7 +194,10 @@
     box-shadow: 0 0 0 2px rgba(82, 109, 130, 0.10) !important;
 }
 
-/* Selected accent */
+
+/* ============================================
+   SELECTED ACCENT
+   ============================================ */
 
 .radio .pmdynaform-radio-items > .radio:has(input[type="radio"]:checked)::before {
     background: #526D82 !important;
@@ -201,7 +209,10 @@
     top: 0 !important;
 }
 
-/* Selected label */
+
+/* ============================================
+   SELECTED LABEL
+   ============================================ */
 
 .radio .pmdynaform-radio-items > .radio:has(input[type="radio"]:checked) > label {
     color: #354B5E !important;
@@ -217,4 +228,3 @@
     outline: 2px solid #526D82 !important;
     outline-offset: 3px !important;
 }
-
