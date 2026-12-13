@@ -1,0 +1,99 @@
+
+        .pm-collapse-button {
+            display: flex !important;
+            flex-direction: row-reverse !important;
+            align-items: center !important;
+            direction: ltr !important;
+            gap: 12px !important;
+
+            width: 100% !important;
+            padding: 0 12px !important;
+            margin: 0 !important;
+
+            background: #FFFFFF !important;
+            border: 1px solid #E2E8F0 !important;
+            border-bottom: 0 !important;
+            border-radius: 12px 12px 0 0 !important;
+
+            cursor: pointer !important;
+            text-align: right !important;
+            outline: none !important;
+            box-shadow: none !important;
+        }
+
+        .pm-collapse-button:hover,
+        .pm-collapse-button:focus,
+        .pm-collapse-button:active {
+            background: #FFFFFF !important;
+            box-shadow: none !important;
+            outline: none !important;
+        }
+
+        .pm-collapse-button .section-header {
+            flex: 1 1 auto;
+            width: auto;
+            min-width: 0;
+        }
+
+        .pm-collapse-control {
+            display: flex;
+            flex-shrink: 0;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+
+            min-width: 92px;
+            height: 36px;
+            padding: 0 10px;
+
+            direction: rtl;
+
+            background: #F1F4F7;
+            border: 1px solid #D8E0E8;
+            border-radius: 8px;
+
+            color: #526579;
+            font-family: Tahoma, sans-serif;
+            font-size: 11px;
+            font-weight: bold;
+
+            white-space: nowrap;
+        }
+
+        .pm-collapse-symbol {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            width: 19px;
+            height: 19px;
+
+            border-radius: 5px;
+            background: #FFFFFF;
+
+            color: #526579;
+            font-size: 16px;
+            font-weight: bold;
+            line-height: 1;
+        }
+
+        .pm-collapse-button:hover .pm-collapse-control {
+            background: #F1F4F7;
+            border-color: #D8E0E8;
+        }
+
+        .pm-collapse-button[aria-expanded="false"] {
+            border-bottom: 1px solid #E2E8F0 !important;
+            border-radius: 12px !important;
+        }
+
+        .pm-collapse-target {
+            background: #FFFFFF !important;
+            border: 1px solid #E2E8F0 !important;
+            border-top: 0 !important;
+            border-radius: 0 0 12px 12px !important;
+        }
+
+        .pm-collapse-target.pm-hidden {
+            display: none !important;
+        }
