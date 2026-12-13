@@ -1,0 +1,91 @@
+
+/* =========================================
+   COLLAPSIBLE SECTION
+========================================= */
+
+.pm-collapse-wrapper {
+    width: 100% !important;
+    margin: 12px 0 18px !important;
+    background: #ffffff !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 12px !important;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04) !important;
+    overflow: hidden !important;
+    direction: rtl !important;
+}
+
+/* =========================================
+   HEADER BUTTON
+========================================= */
+
+.pm-collapse-button {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+
+    width: 100% !important;
+    min-height: 52px !important;
+
+    padding: 14px 18px !important;
+
+    background: #ffffff !important;
+    border: none !important;
+
+    color: #1e293b !important;
+    font-family: inherit !important;
+    font-size: 15px !important;
+    font-weight: 700 !important;
+    text-align: right !important;
+
+    cursor: pointer !important;
+    transition: background .2s ease !important;
+}
+
+.pm-collapse-button:hover {
+    background: #f8fafc !important;
+}
+
+/* =========================================
+   TITLE
+========================================= */
+
+.pm-collapse-title {
+    color: #1e293b !important;
+    font-size: 15px !important;
+    font-weight: 700 !important;
+}
+
+/* =========================================
+   ARROW
+========================================= */
+
+.pm-collapse-icon {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: 28px !important;
+    height: 28px !important;
+
+    background: #f1f5f9 !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 7px !important;
+
+    color: #475569 !important;
+    font-size: 13px !important;
+
+    transition: transform .25s ease !important;
+}
+
+.pm-collapse-button[aria-expanded="true"] .pm-collapse-icon {
+    transform: rotate(180deg) !important;
+    background: #e2e8f0 !important;
+}
+
+/* =========================================
+   COLLAPSED STATE
+========================================= */
+
+.pm-hidden {
+    display: none !important;
+}
