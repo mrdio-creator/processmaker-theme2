@@ -150,26 +150,18 @@
     display: block !important;
     box-sizing: border-box !important;
     width: 100% !important;
-
     padding: 11px 13px !important;
-
     background: #f8fafc !important;
     color: #334155 !important;
-
     border: 1px solid #cbd5e1 !important;
     border-radius: 9px !important;
-
     font-family: inherit !important;
     font-size: 13px !important;
     line-height: 1.6 !important;
-
     direction: rtl !important;
     text-align: right !important;
-
     outline: none !important;
-
     box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04) !important;
-
     transition: border-color .2s ease,
                 box-shadow .2s ease,
                 background .2s ease !important;
@@ -190,7 +182,6 @@
 .grid textarea.form-control {
     height: auto !important;
     min-height: 0 !important;
-
     resize: vertical !important;
     overflow: auto !important;
 }
@@ -202,30 +193,21 @@
 .grid select.form-control {
     display: block !important;
     box-sizing: border-box !important;
-
     width: 100% !important;
     height: 40px !important;
-
     padding: 8px 13px !important;
-
     background-color: #f8fafc !important;
     color: #334155 !important;
-
     border: 1px solid #cbd5e1 !important;
     border-radius: 9px !important;
-
     font-family: inherit !important;
     font-size: 13px !important;
     line-height: 1.6 !important;
-
     direction: rtl !important;
     text-align: right !important;
-
     box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04) !important;
-
     outline: none !important;
     cursor: pointer !important;
-
     transition: border-color .2s ease,
                 box-shadow .2s ease,
                 background .2s ease !important;
@@ -258,9 +240,7 @@
 .grid select.form-control:focus {
     background: #ffffff !important;
     border-color: #3b82f6 !important;
-
     box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.13) !important;
-
     outline: none !important;
 }
 
@@ -326,4 +306,23 @@
 
 .grid .pmdynaform-grid-removerow-responsive .glyphicon:hover {
     background: #ffe4e6 !important;
+}
+
+/* =========================================
+   REQUIRED FIELD ASTERISK
+========================================= */
+
+/* Prevent label text and required star from wrapping */
+.grid label {
+    direction: rtl !important;
+    white-space: nowrap !important;
+}
+
+/* Keep required indicator inline */
+.grid label .required,
+.grid label .pmdynaform-required {
+    display: inline !important;
+    white-space: nowrap !important;
+    margin-right: 5px !important;
+    margin-left: 0 !important;
 }
