@@ -56,7 +56,10 @@
     PMFormDesigner.dropdowns = function (ids) {
         applyClass("dropdown", ids);
     };
-
+    
+    PMFormDesigner.checkbox = function (ids) {
+        applyClass("checkbox", ids);
+    };
 
     // =====================================================
     // PUBLIC: CREATE COLLAPSIBLE SECTION
