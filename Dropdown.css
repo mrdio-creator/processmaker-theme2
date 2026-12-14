@@ -1,0 +1,76 @@
+/* ============================================
+   DROPDOWN - CUSTOM THEME
+   Class: dropdown
+   ============================================ */
+
+/* Main wrapper */
+.dropdown {
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+/* Select element */
+.dropdown select {
+    width: 100% !important;
+    min-height: 44px !important;
+    box-sizing: border-box !important;
+
+    padding: 10px 14px !important;
+    padding-left: 38px !important;
+
+    background-color: #F8FAFC !important;
+    border: 1px solid #DCE3EA !important;
+    border-radius: 9px !important;
+
+    color: #334155 !important;
+    font-family: inherit !important;
+    font-size: 13px !important;
+    font-weight: 500 !important;
+
+    direction: rtl !important;
+    text-align: right !important;
+
+    cursor: pointer !important;
+    outline: none !important;
+    box-shadow: none !important;
+
+    transition: all 0.2s ease;
+
+    appearance: none !important;
+    -webkit-appearance: none !important;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23526D82' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") !important;
+    background-repeat: no-repeat !important;
+    background-position: left 14px center !important;
+}
+
+/* Hover */
+.dropdown select:hover {
+    background-color: #F1F5F9 !important;
+    border-color: #9AABBA !important;
+}
+
+/* Focus */
+.dropdown select:focus {
+    border-color: #526D82 !important;
+    box-shadow: 0 0 0 3px rgba(82, 109, 130, 0.12) !important;
+}
+
+/* Options */
+.dropdown select option {
+    background: #FFFFFF !important;
+    color: #334155 !important;
+    padding: 10px !important;
+}
+
+/* Disabled */
+.dropdown select:disabled {
+    background-color: #EEEEEE !important;
+    color: #94A3B8 !important;
+    cursor: not-allowed !important;
+    opacity: 0.8 !important;
+}
