@@ -1,28 +1,35 @@
-/* ============================================
-   CHECKBOX - CUSTOM THEME
-   Class: checkbox
-   ============================================ */
-
 /* Checkbox wrapper */
 .checkbox {
+    display: flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+    direction: rtl !important;
     margin: 0 !important;
     padding: 12px 16px !important;
     background: #F8FAFC !important;
     border: 1px solid #DCE3EA !important;
     border-radius: 9px !important;
     transition: all 0.2s ease;
+    position: relative;
+}
+
+/* Hide stray pseudo-elements from underlying UI/framework styles if present */
+.checkbox::before,
+.checkbox::after,
+.checkbox label::before,
+.checkbox label::after {
+    content: none !important;
 }
 
 /* Label */
 .checkbox label {
-    display: flex !important;
-    align-items: center !important;
-    gap: 10px !important;
-    direction: rtl !important;
+    flex: 1 1 auto;
+    min-width: 0;
     text-align: right !important;
     color: #334155 !important;
     font-size: 13px !important;
     font-weight: 500 !important;
+    line-height: 1.5;
     cursor: pointer !important;
     padding: 0 !important;
     margin: 0 !important;
