@@ -61,6 +61,9 @@
         applyClass("checkbox", ids);
     };
 
+    PMFormDesigner.checkgroup = function (ids) {
+        applyClass("check_group_class ", ids);
+    };
     // =====================================================
     // PUBLIC: CREATE COLLAPSIBLE SECTION
     // =====================================================
